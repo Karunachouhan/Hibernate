@@ -17,10 +17,10 @@ public class TestInsert {
 
 		UserDTO dto = new UserDTO();
 
-		dto.setFirstName("Ram");
-		dto.setLastName("Sharma");
-		dto.setLogin("ram@gmail.com");
-		dto.setPassword("ram123");
+		dto.setFirstName("Karuna");
+		dto.setLastName("Chouhan");
+		dto.setLogin("karuna@gmail.com");
+		dto.setPassword("k123");
 
 		session.save(dto);
 

@@ -11,23 +11,23 @@ import org.hibernate.criterion.Restrictions;
 import com.rays.dto.UserDTO;
 
 public class TestAuthenticate {
-	
+
 	public static void main(String[] args) {
-		
+
 		SessionFactory sf = new Configuration().configure().buildSessionFactory();
-		
+
 		Session session = sf.openSession();
-		
+
 		Criteria criteria = session.createCriteria(UserDTO.class);
-		
+
 		criteria.add(Restrictions.eq("login", "ram@gmail.com"));
 		criteria.add(Restrictions.eq("password", "ram123"));
-		
+
 		List<UserDTO> list = criteria.list();
-		
+
 		UserDTO dto = null;
-		
-		if(list.size() == 1) {
+
+		if (list.size() == 1) {
 			dto = new UserDTO();
 			dto = list.get(0);
 			System.out.println(dto.getId());
